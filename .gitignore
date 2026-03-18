@@ -1,0 +1,20 @@
+/node_modules
+
+/dist
+
+.env
+
+# Optional: Ignore log files
+/logs
+
+# Optional: Ignore build artifacts
+/build
+
+# Optional: Ignore IDE specific files
+.idea/
+
+# Optional: Ignore OS generated files
+.DS_Store
+Thumbs.db
+# Optional: Ignore coverage reports
+/coverage
